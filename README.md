@@ -69,10 +69,10 @@ Students are required to complete the following Coursera modules as part of the 
 | **A**     | 90 – 100        | Excellent       |
 | **B+**    | 85 – 89      | Very Good       |
 | **B**     | 80 – 84      | Good            |
-| **C+**    | 70 – 79      | Fairly Good     |
-| **C**     | 60 – 69      | Fair            |
-| **D+**    | 55 – 59      | Passable        |
-| **D**     | 50 – 54     | Poor (Pass)     |
+| **C+**    | 75 – 79      | Fairly Good     |
+| **C**     | 70 – 74      | Fair            |
+| **D+**    | 60 – 69      | Passable        |
+| **D**     | 50 – 59     | Poor (Pass)     |
 | **E**     | Below 50        | Fail            |
 
 ---
